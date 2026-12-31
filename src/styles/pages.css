@@ -1,0 +1,247 @@
+/* =========================================================
+   ABC Learning
+   ========================================================= */
+.abc-letter {
+  font-size: clamp(4rem, 13vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-green-600);
+  margin: 0.25rem 0 0.5rem;
+}
+
+.abc-picture {
+  font-size: clamp(4rem, 15vw, 5.5rem);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.abc-word {
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  color: var(--color-text);
+}
+
+/* =========================================================
+   Numbers
+   ========================================================= */
+.big-number {
+  font-size: clamp(4rem, 14vw, 5.75rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-green-600);
+  margin-bottom: 0.5rem;
+}
+
+.counting-objects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(1.8rem, 6vw, 2.5rem);
+  line-height: 1.5;
+}
+
+.number-word {
+  font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+/* =========================================================
+   Daily Objects
+   ========================================================= */
+.object-picture {
+  font-size: clamp(4.5rem, 15vw, 6.25rem);
+  line-height: 1;
+  margin: 0.5rem 0;
+}
+
+.object-name {
+  font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.object-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.25rem 0;
+}
+
+.object-options .option-btn {
+  width: 100%;
+}
+
+@media (max-width: 37.5rem) {
+  .object-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   Daily Life Skills
+   ========================================================= */
+.step-count {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-green-700);
+}
+
+.step-picture {
+  font-size: clamp(3.5rem, 12vw, 5rem);
+  line-height: 1;
+  margin: 0.75rem 0;
+}
+
+.step-title {
+  font-size: clamp(1.3rem, 3.5vw, 1.65rem);
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+}
+
+.step-description {
+  max-width: 34rem;
+  margin: 0 auto;
+  color: var(--color-text-muted);
+  font-size: 1.08rem;
+}
+
+/* =========================================================
+   Communication Skills
+   ========================================================= */
+.communication-page .lesson-progress {
+  margin-top: 0.75rem;
+}
+
+.greeting-emoji {
+  font-size: clamp(4rem, 14vw, 5.5rem);
+  line-height: 1;
+  margin: 1rem 0 0.5rem;
+}
+
+.greeting-word {
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  color: var(--color-green-700);
+  margin-bottom: 1rem;
+}
+
+.explanation {
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 0.25rem;
+  background: var(--color-green-50);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+
+.explanation h3 {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-green-700);
+  margin-bottom: 0.35rem;
+}
+
+.explanation p {
+  color: var(--color-text);
+  font-size: 1.02rem;
+}
+
+/* =========================================================
+   Brain Games
+   ========================================================= */
+.game-pattern {
+  margin: 1.25rem 0 0.75rem;
+  font-size: clamp(2.2rem, 8vw, 3.4rem);
+  line-height: 1.6;
+  letter-spacing: 0.35rem;
+}
+
+/* =========================================================
+   Progress page
+   ========================================================= */
+.progress-page .total-box {
+  max-width: 44rem;
+  margin: 0 auto 1.5rem;
+  padding: 1.75rem 1.25rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-green-600), var(--color-green-500));
+  color: #ffffff;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.total-box__count {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.total-box__label {
+  font-size: 0.95rem;
+  opacity: 0.92;
+}
+
+.progress-list {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.progress-card {
+  padding: 1.15rem 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.progress-card.is-complete {
+  border-color: #a9dcc4;
+  background: var(--color-green-50);
+}
+
+.progress-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.progress-card__header h3 {
+  font-size: 1.05rem;
+  color: var(--color-text);
+}
+
+.status-pill {
+  padding: 0.18rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: #eef1f0;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.status-pill--done {
+  background: var(--color-green-100);
+  color: var(--color-green-800);
+}
+
+.progress-card__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.85rem;
+}
+
+.progress-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}

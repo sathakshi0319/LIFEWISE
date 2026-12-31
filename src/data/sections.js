@@ -1,0 +1,90 @@
+export const learningCards = [
+  {
+    id: 'abc',
+    emoji: '🔤',
+    title: 'ABC Learning',
+    description: 'Explore alphabets and words.',
+    path: '/abc',
+    section: 'ABC Learning',
+    tone: 'green',
+    cta: 'Start Learning',
+  },
+  {
+    id: 'numbers',
+    emoji: '🔢',
+    title: 'Numbers',
+    description: 'Learn counting and numbers.',
+    path: '/numbers',
+    section: 'Numbers',
+    tone: 'blue',
+    cta: 'Start Learning',
+  },
+  {
+    id: 'objects',
+    emoji: '🍎',
+    title: 'Daily Objects',
+    description: 'Identify everyday objects.',
+    path: '/objects',
+    section: 'Daily Objects',
+    tone: 'orange',
+    cta: 'Start Learning',
+  },
+  {
+    id: 'lifeskills',
+    emoji: '🧼',
+    title: 'Life Skills',
+    description: 'Learn routines, try timers and plan your day.',
+    path: '/lifeskills',
+    section: 'Daily Life Skills',
+    tone: 'teal',
+    cta: 'Explore',
+  },
+  {
+    id: 'communication',
+    emoji: '💬',
+    title: 'Communication',
+    description: 'Learn greetings, build sentences and explore feelings.',
+    path: '/communication',
+    section: 'Communication Skills',
+    tone: 'purple',
+    cta: 'Explore',
+  },
+  {
+    id: 'brain-games',
+    emoji: '🧠',
+    title: 'Brain Games',
+    description: 'Play memory, sorting, tracing and pattern games.',
+    path: '/brain-games',
+    section: 'Brain Games',
+    tone: 'pink',
+    cta: 'Explore',
+  },
+  {
+    id: 'progress',
+    emoji: '⭐',
+    title: 'My Progress',
+    description: 'See your completed learning activities.',
+    path: '/progress',
+    tone: 'gold',
+    cta: 'View Progress',
+  },
+]
+
+export const NAV_LINKS = [
+  { path: '/', label: 'Home', announcement: 'Welcome to Life Wise' },
+  { path: '/abc', label: 'ABC', announcement: 'ABC learning' },
+  { path: '/numbers', label: 'Numbers', announcement: 'Number learning' },
+  { path: '/objects', label: 'Objects', announcement: 'Daily objects learning' },
+  { path: '/lifeskills', label: 'Life Skills', announcement: 'Daily life skills' },
+  { path: '/communication', label: 'Communication', announcement: 'Communication skills' },
+  { path: '/brain-games', label: 'Brain Games', announcement: 'Brain games' },
+  { path: '/progress', label: 'Progress', announcement: 'My learning progress' },
+]
+
+export const PROGRESS_SECTIONS = learningCards
+  .filter((card) => card.section)
+  .map((card) => ({
+    name: card.section,
+    path: card.path,
+    emoji: card.emoji,
+  }))

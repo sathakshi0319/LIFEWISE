@@ -1,0 +1,136 @@
+/* =========================================================
+   Life skills timers
+   ========================================================= */
+.lifeskills-page .chip-row {
+  margin-bottom: 0.25rem;
+}
+
+.timer-card {
+  margin-top: 1.25rem;
+}
+
+.timer-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.timer-header__emoji {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.timer-clock {
+  margin: 0.85rem 0 1rem;
+  font-size: clamp(3.25rem, 13vw, 4.75rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-green-700);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.timer-prompt {
+  min-height: 1.7rem;
+  margin-top: 1rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* =========================================================
+   My Day schedule
+   ========================================================= */
+.schedule-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1rem;
+  max-width: 60rem;
+  margin: 1.25rem auto 0;
+}
+
+.schedule-groups .lesson-card {
+  max-width: none;
+  margin: 0;
+  text-align: left;
+  border-top: 5px solid var(--group-accent, var(--color-green-500));
+}
+
+.schedule-group--morning {
+  --group-accent: #f59e0b;
+}
+
+.schedule-group--afternoon {
+  --group-accent: #f97316;
+}
+
+.schedule-group--evening {
+  --group-accent: #6d28d9;
+}
+
+.schedule-group h3 {
+  color: var(--group-accent, var(--color-green-700));
+  margin-bottom: 0.75rem;
+}
+
+.schedule-items {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.schedule-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition),
+    transform var(--transition);
+}
+
+.schedule-item:hover {
+  border-color: var(--color-green-500);
+  background: var(--color-green-50);
+  transform: translateY(-1px);
+}
+
+.schedule-item.is-checked,
+.schedule-item[aria-pressed="true"] {
+  background: var(--color-green-50);
+  border-color: var(--color-green-500);
+}
+
+.schedule-item__emoji {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.schedule-item__label {
+  flex: 1;
+}
+
+.schedule-item.is-checked .schedule-item__label {
+  color: var(--color-green-800);
+}
+
+.schedule-item__check {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.lifeskills-page .lesson-progress {
+  margin-top: 0.25rem;
+}
+
+.lifeskills-page .schedule-groups + .feedback {
+  text-align: center;
+}
